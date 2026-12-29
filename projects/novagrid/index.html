@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a2138'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='800' fill='%23ffffff' text-anchor='middle'%3EJO%3C/text%3E%3Ccircle cx='50' cy='14' r='5' fill='%23ff8a5c'/%3E%3C/svg%3E">
+<title>NovaGrid Energy Case Study — Jerry Olatoyan, Data Analyst</title>
+<meta name="description" content="110 spike readings under a strict rule, 98.18% alert coverage — and total consumption still below the comparator, so spikes are an investigation list, not measured waste.">
+<meta name="author" content="Jerry Olatoyan">
+<link rel="canonical" href="https://wittyjerry.github.io/projects/novagrid/">
+<meta property="og:type" content="article"><meta property="og:title" content="NovaGrid Energy Case Study — Jerry Olatoyan">
+<meta property="og:description" content="110 spike readings under a strict rule, 98.18% alert coverage — and total consumption still below the comparator, so spikes are an investigation list, not measured waste."><meta property="og:url" content="https://wittyjerry.github.io/projects/novagrid/"><meta property="og:image" content="https://wittyjerry.github.io/assets/img-ecd7bc412254.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="NovaGrid Energy Case Study — Jerry Olatoyan">
+<meta name="twitter:description" content="110 spike readings under a strict rule, 98.18% alert coverage — and total consumption still below the comparator, so spikes are an investigation list, not measured waste."><meta name="twitter:image" content="https://wittyjerry.github.io/assets/img-ecd7bc412254.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@600;700;800;900&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#edf2f8;--surface:#fff;--ink:#12283d;--muted:#476076;--line:#d3dfea;--navy:#0a2138;--pa:#f0764a;--pb:#f7b267;--pdeep:#a63d14;--ptint:#fdeadd}
+@media(prefers-color-scheme:dark){:root{--bg:#07182b;--surface:#0f2438;--ink:#ecf4fb;--muted:#a9c0d4;--line:#23405c;--pdeep:#f7b267;--ptint:#123a4d}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans",system-ui,sans-serif;font-size:16.5px;line-height:1.6}
+a{color:var(--pdeep)} .wrap{max-width:980px;margin:0 auto;padding:0 22px}
+.nav{background:var(--navy);color:#fff}.nav-in{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;max-width:980px;margin:auto}
+.brand{color:#fff;font-family:"Libre Franklin",sans-serif;font-weight:900;text-decoration:none;font-size:1.15rem}.brand span{color:#ff8a5c}
+.nav a{color:#dbeafe;text-decoration:none;font-weight:700;margin-left:18px}.nav .brand{margin:0}
+.hero{background:linear-gradient(135deg,var(--navy),var(--pa));color:#fff;padding:54px 0 44px}
+.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-weight:800;font-size:.8rem;color:#ffd9a8}
+h1{font-family:"Libre Franklin",sans-serif;font-size:clamp(2.2rem,6vw,4rem);line-height:1.05;margin:.2em 0}
+.headline{font-size:1.2rem;max-width:760px}.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.tag{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:5px 11px;border-radius:999px;font-weight:700;font-size:.88rem}
+main{padding:34px 0 54px}.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-bottom:26px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--pa);border-radius:14px;padding:18px}
+.kpi .v{font-family:"IBM Plex Mono",monospace;font-size:1.45rem;font-weight:600;color:var(--pdeep)}.kpi .l{color:var(--muted)}
+.block{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px;margin:18px 0}
+h2{font-family:"Libre Franklin",sans-serif;margin:0 0 12px}h3{font-family:"Libre Franklin",sans-serif}
+.catch{background:var(--ptint);border-left:6px solid var(--pa);border-radius:12px;padding:20px}
+.dash{margin:0 0 22px}.dash img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);display:block}
+figcaption{color:var(--muted);margin-top:9px;font-size:.94rem}
+.bar-row{display:grid;grid-template-columns:minmax(120px,1fr) 2fr 90px;gap:12px;align-items:center;margin:10px 0}
+.bar-track{background:var(--line);height:16px;border-radius:999px;overflow:hidden}.bar-fill{display:block;height:100%;background:linear-gradient(90deg,var(--pa),var(--pb))}.bar-fill.alt{background:var(--pb)}
+.bv{font-family:"IBM Plex Mono",monospace;text-align:right}.chart-note{color:var(--muted)}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}.btn{display:inline-block;padding:12px 18px;border-radius:999px;font-weight:800;text-decoration:none;background:var(--pa);color:#fff}
+.btn.secondary{background:transparent;color:var(--pdeep);border:2px solid var(--pa)}
+.pager{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:28px}
+.cta{background:linear-gradient(135deg,var(--navy),var(--pa));color:#fff;border-radius:18px;padding:28px;margin-top:30px}.cta a{color:#fff;font-weight:800}
+footer{background:var(--navy);color:#dbeafe;padding:26px 0}footer a{color:#fff}
+@media(max-width:640px){.bar-row{grid-template-columns:1fr 70px}.bar-track{grid-column:1/-1;order:3}.nav a{margin-left:10px}}
+</style></head><body>
+<nav class="nav"><div class="nav-in"><a class="brand" href="../../">Jerry Olatoyan<span>.</span></a><div><a href="../../#projects">Projects</a><a href="../../#about">About</a><a href="../../#contact">Contact</a></div></div></nav>
+<header class="hero"><div class="wrap"><p class="eyebrow">Energy · 1–7 Jan 2024 · 20 households · Case study</p><h1>NovaGrid Energy</h1><p class="headline"><strong>110 spike readings</strong> under a strict rule, <strong>98.18%</strong> alert coverage — and total consumption still below the comparator, so spikes are an investigation list, not measured waste.</p><div class="tags"><span class="tag">Excel</span><span class="tag">Python</span><span class="tag">Tableau</span></div></div></header>
+<main><div class="wrap">
+<div class="kpis"><div class="kpi"><div class="v">110</div><div class="l">spike readings · 1.64% of valid</div></div><div class="kpi"><div class="v">98.18%</div><div class="l">alert coverage · 108 of 110</div></div><div class="kpi"><div class="v">22.73 kWh</div><div class="l">total spike excess</div></div></div>
+<section class="block"><h2>Dashboard views</h2><figure class="dash"><img src="../../assets/img-ecd7bc412254.jpg" alt="NovaGrid Energy Tableau dashboard in peach tones showing 110 spike readings in 107 episodes, 111 alerts sent with 98.18% alert coverage and 77 resolved (69.37%), with spike reasons and a region by housing-type heatmap." loading="eager" decoding="async"><figcaption><strong>NovaGrid Energy — View 1 · Spike and alert overview (Tableau dashboard).</strong> View 1 of 2.</figcaption></figure><figure class="dash"><img src="../../assets/img-a118b0518ff6.jpg" alt="NovaGrid Energy Tableau dashboard, second view, showing daily energy for 1 to 7 January 2024, actual consumption of 4,985.08 kWh against a provisional comparator, energy by housing type, household spike frequency versus excess, and weekday versus weekend spikes." loading="lazy" decoding="async"><figcaption><strong>NovaGrid Energy — View 2 · Daily energy and spike patterns (Tableau dashboard).</strong> View 2 of 2.</figcaption></figure></section>
+<section class="block"><h2>Business question</h2><p>Where does abnormal consumption occur, are alerts catching it, and what is it worth investigating?</p><h2>Data, grain and period</h2><p>1–7 January 2024, 20 households. Valid readings 6,720 (6,782 supplied − 19 missing core − 43 exact duplicates). Total energy 4,985.08 kWh; mean household 249.25 kWh over the week.</p></section>
+<section class="block"><div class="catch"><h2>The baseline catch</h2><p>A true historical-average baseline needs the preceding 28 days, which were not provided — the supplied comparator is provisional. And total actual consumption was 9.28 kWh below that comparator despite the spikes, so spike excess (22.73 kWh) is an investigation opportunity, not avoidable waste. No savings, fault or causal claim is made without tariffs, causes and a validated baseline.</p></div></section>
+<section class="block"><h2>Method</h2><p>Strict spike rule (actual &gt; 1.4 × comparator), episode grouping, and alert-coverage reconciliation against spike detail. Excel workbook reconciled back to the Python analysis, with a Tableau dashboard for monitoring.</p><h2>Findings</h2><ul><li>110 spike readings (1.64% of 6,720 valid) grouped into 107 episodes, with 22.73 kWh of excess over the comparator.</li><li>Alert coverage was 98.18% (108 of 110 spikes alerted), mean alert delay 15.17 minutes, but recorded resolution was only 69.37% (77 of 111).</li><li>Every one of the 20 households had at least 2 spikes; CUST006 led on frequency (11) and excess (2.38 kWh).</li><li>4 and 5 January were the peak days, with 19 spikes each.</li></ul></section>
+<section class="block"><h2>Detection vs follow-through</h2><p class="chart-note">Coverage is strong; recorded resolution is where the process leaks. Spike share uses 6,720 valid readings as its base.</p><div class="bar-row"><span class="bl">Alert coverage</span><span class="bar-track"><span class="bar-fill" style="width:98.18%"></span></span><span class="bv">98.18%</span></div><div class="bar-row"><span class="bl">Recorded resolution</span><span class="bar-track"><span class="bar-fill" style="width:69.37%"></span></span><span class="bv">69.37%</span></div><div class="bar-row"><span class="bl">Spike readings</span><span class="bar-track"><span class="bar-fill" style="width:1.64%"></span></span><span class="bv">1.64%</span></div></section>
+<section class="block"><h2>Recommended next steps</h2><ul><li>Collect the preceding 28 days to build a validated baseline, plus tariff and cause data before any savings estimate.</li><li>Close the resolution gap: coverage is 98.18% but only 69.37% of alerts show a recorded resolution.</li><li>Work the household investigation list starting with the highest-frequency, highest-excess household.</li></ul><h2>Limitations — what was not claimed</h2><ul><li>Comparator is provisional; spike excess is not measured avoidable waste and no savings figure is claimed.</li><li>One week and 20 households: no seasonal or population generalization.</li><li>Alert resolution is as recorded; unrecorded resolutions would change the 69.37%.</li></ul></section>
+<section class="block"><h2>Built with</h2><p><strong>Built with:</strong> Excel analysis workbook reconciled to the Python analysis, with a Tableau dashboard for spike and alert monitoring.</p><p><strong>Deliverables:</strong> Business insights report, Excel analysis workbook, spike detail and alert analysis summaries, data dictionary and Tableau dashboard.</p><div class="actions"><a class="btn" href="https://github.com/WittyJerry/Detecting-Abnormal-Energy-Spikes-and-Preventing-Energy-Waste" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a><a class="btn secondary" href="../../#projects">All featured projects</a></div></section>
+<div class="pager"><a href="../tech-innovators/">← Tech Innovators Inc.</a><a href="../hometech/">HomeTech Solutions →</a></div>
+<aside class="cta"><h2>Open to Data Analyst and BI roles</h2><p>Based in Calgary, Alberta, and open to Data Analyst, Business Intelligence Analyst and related analytics opportunities in Calgary and remote Canada.</p><p><a href="mailto:olatoyanjerry1@gmail.com">olatoyanjerry1@gmail.com</a> · <a href="https://www.linkedin.com/in/jerry-olatoyan/">LinkedIn</a> · <a href="../../Jerry_Olatoyan_Resume.pdf">Download resume</a></p></aside>
+</div></main>
+<footer><div class="wrap">© 2026 Jerry Olatoyan · Calgary, Alberta · Data Analyst · <a href="../../">wittyjerry.github.io</a></div></footer>
+</body></html>
