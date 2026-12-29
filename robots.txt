@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wittyjerry.github.io/sitemap.xml
